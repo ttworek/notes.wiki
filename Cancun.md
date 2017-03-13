@@ -36,15 +36,6 @@ Outdoor dining area.  Hamburgers, hot dogs and wraps.
 **CANTINA**  
 24 hours?  (no hours posted)  
 
-
-## Gay Beach
-[Reference](http://cancun.gaycities.com/beaches/)
-### Playa Delfines
-Popular gay beach, pretty much the only one.  
-Though the water is generally too treacherous to swim in, Playa Delfines is a popular place with gay tourists. The white sands are perfect for sunning, the water is many shades of blue and the view is incredible. This beach is also popular for surfing, and a great place for taking lessons.  
-[Google Maps](https://goo.gl/maps/1PPhmxgDnjo) - 6 minutes, maybe walkable
-
-
 ## Chichen Itza
 [Travel Guide](http://wikitravel.org/en/Chichen_Itza) | [Google Maps](https://goo.gl/maps/e8sRNk8QPRk) - 2 hrs 20 min, with tolls
 
@@ -79,4 +70,31 @@ Open hours: 8 a.m. and 5 p.m.
 Best to get there early in the morning or late in the day to avoid the crowds.
 
 Relaxing on the beach is a nice way to end the day at Tulum. Its pristine sands and alluring waters rival those found in Cancun.
+
+## Groceries
+
+[Chedraui Supermarket](https://goo.gl/maps/3uG1RHCtHXk)  
+[Walmart](https://goo.gl/maps/haPF6vGrkB72)  
+
+
+
+## Downtown Cancun
+
+[Top 5 things to do](http://www.travelandleisure.com/local-experts/cancun/5-things-do-downtown-cancun)  
+* Parque Las Palapas - Main park
+* Market 28 - Souvenir stands, jewelry shops, food
+* Malecon Tajamar - Delightful walkway along the Nichupte Lagoon
+* Malecon Americas Shopping Center
+* Avenida Tulum and City Hall
+
+
+## Gay Beach
+[Reference](http://cancun.gaycities.com/beaches/)
+### Playa Delfines
+Popular gay beach, pretty much the only one.  
+Though the water is generally too treacherous to swim in, Playa Delfines is a popular place with gay tourists. The white sands are perfect for sunning, the water is many shades of blue and the view is incredible. This beach is also popular for surfing, and a great place for taking lessons.  
+[Google Maps](https://goo.gl/maps/1PPhmxgDnjo) - 6 minutes, maybe walkable
+
+
+## Gay Bars
 
