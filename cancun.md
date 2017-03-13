@@ -39,11 +39,11 @@ Outdoor dining area.  Hamburgers, hot dogs and wraps.
 24 hours?  (no hours posted)  
 
 
-## Gay Beaches
+## Gay Beach
 [Reference](http://cancun.gaycities.com/beaches/)
 ### Playa Delfines
-Popular gay beach
-Though the water is generally to treacherous to swim in, Playa Delfines is a popular place with gay tourists. The white sands are perfect for sunning, the water is many shades of blue and the view is incredible. This beach is also popular for surfing, and a great place for taking lessons.  
+Popular gay beach, pretty much the only one.  
+Though the water is generally too treacherous to swim in, Playa Delfines is a popular place with gay tourists. The white sands are perfect for sunning, the water is many shades of blue and the view is incredible. This beach is also popular for surfing, and a great place for taking lessons.  
 [Google Maps](https://goo.gl/maps/1PPhmxgDnjo) - 6 minutes, maybe walkable
 
 
