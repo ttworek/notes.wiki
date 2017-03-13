@@ -51,16 +51,21 @@ Though the water is generally too treacherous to swim in, Playa Delfines is a po
 Open daily, 9-5  
 Come to the archaeological site early in the day before the sun is so hot, and the day-trippers arrive.  
 
-Consider the services of a guide. They can be found in the museum at the entrance and are very nice and reasonably priced.
+Consider the services of a guide. They can be found in the museum at the entrance and are very nice and reasonably priced.  
+OR download a guide book app for your smartphone or you explore on your own with a guide book and map.
 
 If you have time and are looking for a more adventurist route, the 'libre' road that runs parallel to the toll highway goes through and by many villages and gives a better feel for the area. If you take the libre route, you will need to be more alert for pedestrians and animals on the road, as well as the numerous speed bumps you will encounter.
+
+Visit Cenote Ik kil after 
 
 Entrance fee ($232 mxn/$12 usd)  
 Parking fee ($30 mxn/$1.50 usd)  
 Bring cash, as paying by credit card costs 10% extra
 
 
-
+## Cenote Ik kil
+[10 Recommendations](http://www.wowexcursions.com/blog/10-recommendations-when-visiting-cenote-ik-kil-ecological-park-in-yucatan-mexico/)
+* Bring swimsuit and towel
 
 
 
