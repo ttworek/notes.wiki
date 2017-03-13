@@ -73,7 +73,7 @@ Admission fee: 70 MXN ($5) for adults
 
 
 ## Tulum
-[Google Maps](https://goo.gl/maps/VppQWadFWwJ2)  [Crappy Guide](http://www.tulumruins.net/Tulum-Guide.html)
+[Google Maps](https://goo.gl/maps/VppQWadFWwJ2) | [Crappy Guide](http://www.tulumruins.net/Tulum-Guide.html)
 
 Open hours: 8 a.m. and 5 p.m.  
 Best to get there early in the morning or late in the day to avoid the crowds.
