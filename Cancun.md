@@ -58,15 +58,25 @@ If you have time and are looking for a more adventurist route, the 'libre' road 
 
 Visit Cenote Ik kil after 
 
-Entrance fee ($232 mxn/$12 usd)  
-Parking fee ($30 mxn/$1.50 usd)  
+Entrance fee: 232 mxn ($12)  
+Parking fee: 30 mxn ($1.50)  
 Bring cash, as paying by credit card costs 10% extra
 
 
 ## Cenote Ik kil
 [10 Recommendations](http://www.wowexcursions.com/blog/10-recommendations-when-visiting-cenote-ik-kil-ecological-park-in-yucatan-mexico/)
 * Bring swimsuit and towel
+* Avoid lotions or creams. You must shower before entering the cenote.
 
+Open hours: 8am – 5pm  
+Admission fee: 70 MXN ($5) for adults
 
 
 ## Tulum
+[Google Maps](https://goo.gl/maps/VppQWadFWwJ2)  [Crappy Guide](http://www.tulumruins.net/Tulum-Guide.html)
+
+Open hours: 8 a.m. and 5 p.m.  
+Best to get there early in the morning or late in the day to avoid the crowds.
+
+Relaxing on the beach is a nice way to end the day at Tulum. Its pristine sands and alluring waters rival those found in Cancun.
+
