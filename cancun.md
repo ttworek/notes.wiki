@@ -4,18 +4,38 @@
 
 ### Restaurants
 
-**KALMIA**  
-Open from 6:30 a.m. to 11 p.m.  
-Large windows offering panoramic views of the Caribbean. International/regional cuisine
-
 **SAN TELMO**  
 Open from 5 p.m. to 11 p.m.  
 Argentinean steak house.  Surcharge.
+
+**KALMIA**  
+Open from 6:30 a.m. to 11 p.m.  
+Large windows offering panoramic views of the Caribbean. International/regional cuisine
 
 **CEVICHERÍA**  
 Open from 12 p.m. to 6 p.m.  
 Open-air, near swimming pools and the Caribbean. Snacks, ceviche, tacos, salsas, and beer.  Music.
 
+**TRATTORIA**  
+Open 6 p.m. to 10 p.m.  
+Trattoria-style restaurant.  Pastas, salads, bruschetta and panini.
+
+**EL ROSATO**  
+Open 5 p.m. to 10:30 p.m.  
+South Italy. Pizzas, pastas, salads, 70+ gourmet dishes. It’s like stepping into Europe.
+
+**PIZZERIA**  
+Open 12 p.m. to 4 p.m.
+
+**SUSHI CORNER**  
+Open 5 p.m. to 1 a.m.
+
+**THE GRILL**  
+Open 12 p.m. to 3 p.m.  
+Outdoor dining area.  Hamburgers, hot dogs and wraps.
+
+**CANTINA**  
+24 hours?  (no hours posted)  
 
 ## Chichen Itza
 
