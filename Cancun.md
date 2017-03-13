@@ -46,13 +46,21 @@ Though the water is generally too treacherous to swim in, Playa Delfines is a po
 
 
 ## Chichen Itza
+[Travel Guide](http://wikitravel.org/en/Chichen_Itza) | [Google Maps](https://goo.gl/maps/e8sRNk8QPRk) - 2 hrs 20 min, with tolls
+
+Open daily, 9-5  
+Come to the archaeological site early in the day before the sun is so hot, and the day-trippers arrive.  
+
+Consider the services of a guide. They can be found in the museum at the entrance and are very nice and reasonably priced.
+
+If you have time and are looking for a more adventurist route, the 'libre' road that runs parallel to the toll highway goes through and by many villages and gives a better feel for the area. If you take the libre route, you will need to be more alert for pedestrians and animals on the road, as well as the numerous speed bumps you will encounter.
 
 Entrance fee ($232 mxn/$12 usd)  
 Parking fee ($30 mxn/$1.50 usd)  
 Bring cash, as paying by credit card costs 10% extra
 
-[Google Maps](https://goo.gl/maps/e8sRNk8QPRk) - 2 hrs 20 min, with tolls  
-[Wiki Travel Guide](http://wikitravel.org/en/Chichen_Itza)
+
+
 
 
 
