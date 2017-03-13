@@ -1,5 +1,3 @@
-# Cancun
-
 ## Fiesta Americana Condesa Cancun
 
 ### Restaurants
