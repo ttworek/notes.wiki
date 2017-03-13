@@ -3,6 +3,7 @@
 ## Fiesta Americana Condesa Cancun
 
 ### Restaurants
+[Dining Info](http://lacoleccionresorts.com/properties/cancun/fiesta-americana-condesa/dining.php?content=site-info)
 
 **SAN TELMO**  
 Open from 5 p.m. to 11 p.m.  
